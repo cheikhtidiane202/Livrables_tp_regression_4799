@@ -1,35 +1,31 @@
-# Gradle files
-.gradle/
-build/
-.kotlin/
+# Jupyter
+.ipynb_checkpoints/
 
-# Local configuration file (sdk path, etc)
-local.properties
+# Python
+__pycache__/
+*.py[cod]
 
-# Log/OS Files
-*.log
+# Environnements virtuels
+venv/
+.venv/
+env/
 
-# Android Studio generated files and folders
-captures/
-.externalNativeBuild/
-.cxx/
-*.aab
-*.apk
-output-metadata.json
+# Secrets
+.env
 
-# IntelliJ
-*.iml
+# Éditeurs
 .idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
+.vscode/
 
-# Keystore files
-*.jks
-*.keystore
+# Logs et fichiers du système
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
 
-# Google Services (e.g. APIs or Firebase)
-google-services.json
+# Fichiers temporaires Word / Office
+~$*
 
-# Android Profiling
-*.hprof
+# Ne jamais publier la liste des numéros TP des camarades
+etudiant-numeros.xlsx
+étudiant-numeros.xlsx
